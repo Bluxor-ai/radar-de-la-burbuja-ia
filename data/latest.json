@@ -4,9 +4,9 @@
   "radar_model_version": "2.0.0",
   "capex_model_version": "2.0.0",
   "config_sha256": "bfb664c53d9a498eb60633187ee9f34092474d27be4d9fb877d922cf15736f5b",
-  "code_revision": "0dbcf35a5e4b04f06d5bb5e50719d273cbec19ab",
-  "observation_id": "github:46122933945",
-  "generated_at": "2026-11-28T01:50:04-06:00",
+  "code_revision": "b4ca3459ee9180dad54b289668a5bbe7130d9bb3",
+  "observation_id": "github:46238100241",
+  "generated_at": "2026-11-29T01:28:36-06:00",
   "market_as_of": "2026-11-27",
   "macro_as_of": "2026-11-20",
   "bubble_score": 63.1339131763217,
@@ -347,7 +347,7 @@
       "one_at_a_time": "Se reduce o aumenta un peso 25% respecto de su valor base y se redistribuye el resto proporcionalmente."
     },
     "model_version": "2.0.0",
-    "generated_at": "2026-11-28T01:50:04-06:00",
+    "generated_at": "2026-11-29T01:28:36-06:00",
     "market_as_of": "2026-11-27",
     "config_sha256": "bfb664c53d9a498eb60633187ee9f34092474d27be4d9fb877d922cf15736f5b",
     "historical_validation": {
@@ -439,10 +439,10 @@
   "inputs": {
     "excess_return_pp": 62.56387273788731,
     "relative_returns_2y_pp": {
-      "QQQ": 4.706589882275902,
-      "SMH": 54.65275671188046,
+      "QQQ": 4.706597831460102,
+      "SMH": 54.652767966957306,
       "SOXX": 62.56387273788731,
-      "NVDA": -22.632324463826436
+      "NVDA": -22.63231373202459
     },
     "vix": 23.809999465942383,
     "vix_5d_change": -0.3365840102853338,
@@ -606,8 +606,8 @@
         "capped_weights": {
           "AMZN": 0.35,
           "GOOGL": 0.26776575434768657,
-          "MSFT": 0.2052601392543156,
-          "META": 0.17697410639799782
+          "META": 0.17697410639799782,
+          "MSFT": 0.2052601392543156
         },
         "score": 0.0,
         "formula": "clamp(50 - 2.5 × crecimiento interanual ponderado en puntos porcentuales)"
@@ -650,14 +650,14 @@
       "score": 0.0,
       "formula": "clamp(50 - 2.5 × crecimiento interanual en puntos porcentuales)",
       "available_observations": 153,
-      "fetched_at": "2026-11-28T07:50:07+00:00",
+      "fetched_at": "2026-11-29T07:28:38+00:00",
       "note": "Proxy mensual de actividad de construcción de centros de datos. No observa cancelaciones individuales ni conexiones eléctricas."
     },
     "cloud_gpu_snapshot": {
       "source": "https://prices.azure.com/api/retail/prices",
       "sku": "Standard_ND96isr_H100_v5",
       "currency": "USD",
-      "fetched_at": "2026-11-28T07:50:07+00:00",
+      "fetched_at": "2026-11-29T07:28:38+00:00",
       "price_effective_as_of": "2026-01-01",
       "median_discount": 0.8151999999999999,
       "median_discount_percent": 81.52,
@@ -889,11 +889,11 @@
   "data_quality": {
     "status": "Parcial",
     "warnings": [
-      "CAPE de Shiller está vencida (134 días; máximo 45).",
-      "Capitalización bursátil / PIB está vencida (149 días; máximo 90).",
-      "Concentración del S&P 500 está vencida (131 días; máximo 30).",
-      "Deuda de margen está vencida (151 días; máximo 75).",
-      "Prima por riesgo crediticio (EBP) está vencida (151 días; máximo 75)."
+      "CAPE de Shiller está vencida (135 días; máximo 45).",
+      "Capitalización bursátil / PIB está vencida (150 días; máximo 90).",
+      "Concentración del S&P 500 está vencida (132 días; máximo 30).",
+      "Deuda de margen está vencida (152 días; máximo 75).",
+      "Prima por riesgo crediticio (EBP) está vencida (152 días; máximo 75)."
     ],
     "source_fallback_count": 7,
     "capex_coverage": 0.85,
@@ -967,7 +967,7 @@
       "as_of": "2026-07-17",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 134 días; máximo: 45."
+      "note": "Edad: 135 días; máximo: 45."
     },
     {
       "label": "Capitalización bursátil / PIB",
@@ -976,7 +976,7 @@
       "as_of": "2026-07-02",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 149 días; máximo: 90."
+      "note": "Edad: 150 días; máximo: 90."
     },
     {
       "label": "Concentración del S&P 500",
@@ -985,7 +985,7 @@
       "as_of": "2026-07-20",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 131 días; máximo: 30."
+      "note": "Edad: 132 días; máximo: 30."
     },
     {
       "label": "Deuda de margen",
@@ -994,7 +994,7 @@
       "as_of": "2026-06",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 151 días; máximo: 75."
+      "note": "Edad: 152 días; máximo: 75."
     },
     {
       "label": "Emisiones de acciones",
@@ -1003,7 +1003,7 @@
       "as_of": "2026-H1",
       "mode": "Manual fechado",
       "status": "Disponible",
-      "note": "Edad: 151 días; máximo: 220."
+      "note": "Edad: 152 días; máximo: 220."
     },
     {
       "label": "Prima por riesgo crediticio (EBP)",
@@ -1012,7 +1012,7 @@
       "as_of": "2026-06",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 151 días; máximo: 75."
+      "note": "Edad: 152 días; máximo: 75."
     }
   ],
   "slow_inputs_as_of": {
