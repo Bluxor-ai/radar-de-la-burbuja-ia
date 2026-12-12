@@ -4,21 +4,21 @@
   "radar_model_version": "2.0.0",
   "capex_model_version": "2.0.0",
   "config_sha256": "bfb664c53d9a498eb60633187ee9f34092474d27be4d9fb877d922cf15736f5b",
-  "code_revision": "e3cc86cec1a6df37187114aabe4a1b30ad4766dc",
-  "observation_id": "github:48290683815",
-  "generated_at": "2026-12-09T05:23:21-06:00",
-  "market_as_of": "2026-12-08",
-  "macro_as_of": "2026-11-27",
-  "bubble_score": 62.999830960862575,
+  "code_revision": "c547a4196320c2ce63fa6906ec8b8c292041935f",
+  "observation_id": "github:48938553152",
+  "generated_at": "2026-12-11T23:53:38-06:00",
+  "market_as_of": "2026-12-11",
+  "macro_as_of": "2026-12-04",
+  "bubble_score": 62.845085264869184,
   "bubble_regime": "PREPARAR",
-  "structural_score": 76.84800564183365,
-  "confirmation_score": 55.54312151726277,
-  "capex_score": 37.05691088767898,
+  "structural_score": 77.4454717860143,
+  "confirmation_score": 54.98333867656028,
+  "capex_score": 34.30514558611264,
   "capex_coverage": 0.85,
   "structural_weight": 0.35,
   "confirmation_weight": 0.65,
-  "capex_regime": "VIGILAR",
-  "capex_preliminary_regime": "VIGILAR",
+  "capex_regime": "BAJO",
+  "capex_preliminary_regime": "BAJO",
   "blocks": [
     {
       "label": "Valuación y expectativas",
@@ -28,9 +28,9 @@
     },
     {
       "label": "Concentración y subida temática",
-      "score": 74.39837876978507,
+      "score": 76.48951027441734,
       "weight": 0.1,
-      "contribution": 7.439837876978507
+      "contribution": 7.6489510274417345
     },
     {
       "label": "Apalancamiento y reversión",
@@ -58,9 +58,9 @@
     },
     {
       "label": "Volatilidad y presión vendedora",
-      "score": 74.020193241472,
+      "score": 71.59446759842788,
       "weight": 0.15,
-      "contribution": 11.1030289862208
+      "contribution": 10.739170139764182
     }
   ],
   "weight_sensitivity": {
@@ -70,7 +70,7 @@
     "seed": 20260723,
     "samples": 20000,
     "base": {
-      "score": 62.999830960862575,
+      "score": 62.84508526486919,
       "regime": "PREPARAR",
       "structural_weight": 0.35,
       "confirmation_weight": 0.65,
@@ -82,7 +82,7 @@
         },
         {
           "label": "Concentración y subida temática",
-          "score": 74.39837876978507,
+          "score": 76.48951027441734,
           "weight": 0.1
         },
         {
@@ -107,7 +107,7 @@
         },
         {
           "label": "Volatilidad y presión vendedora",
-          "score": 74.020193241472,
+          "score": 71.59446759842788,
           "weight": 0.15
         }
       ]
@@ -116,38 +116,38 @@
       "scenario_a_fixed_group_shares": {
         "method": "Cada peso recibe un multiplicador uniforme entre 0.75 y 1.25. Los primeros cuatro se renormalizan a 35% y los últimos tres a 65%.",
         "score_percentiles": {
-          "p5": 58.59809020402337,
-          "p50": 62.975346501340674,
-          "p95": 67.38782418160699
+          "p5": 58.45492688339771,
+          "p50": 62.82216492938342,
+          "p95": 67.2179947854974
         },
-        "base_regime_retained_pct": 76.07000000000001,
+        "base_regime_retained_pct": 77.795,
         "regime_distribution_pct": {
           "NORMAL": 0.0,
           "VIGILAR": 0.0,
-          "PREPARAR": 76.07000000000001,
-          "ALERTA ALTA": 23.93,
+          "PREPARAR": 77.795,
+          "ALERTA ALTA": 22.205,
           "ALERTA CRÍTICA": 0.0
         },
-        "minimum_score": 55.82642134643436,
-        "maximum_score": 70.20995329644602
+        "minimum_score": 55.73094041760751,
+        "maximum_score": 69.96158561480716
       },
       "scenario_b_variable_structural_share": {
         "method": "Usa los mismos multiplicadores por bloque; el peso estructural se sortea con distribución triangular 25%/35%/45% y confirmación recibe el resto.",
         "score_percentiles": {
-          "p5": 58.301099115179554,
-          "p50": 63.03408152970114,
-          "p95": 67.50544541168641
+          "p5": 58.152830872717324,
+          "p50": 62.87331836485713,
+          "p95": 67.34161032509505
         },
-        "base_regime_retained_pct": 74.86,
+        "base_regime_retained_pct": 76.37,
         "regime_distribution_pct": {
           "NORMAL": 0.0,
           "VIGILAR": 0.0,
-          "PREPARAR": 74.86,
-          "ALERTA ALTA": 25.14,
+          "PREPARAR": 76.37,
+          "ALERTA ALTA": 23.630000000000003,
           "ALERTA CRÍTICA": 0.0
         },
-        "minimum_score": 54.191347289784446,
-        "maximum_score": 70.81277825141436
+        "minimum_score": 53.96896155066223,
+        "maximum_score": 70.61439427972398
       }
     },
     "leave_one_out": [
@@ -155,56 +155,56 @@
         "label": "Valuación y expectativas",
         "omitted_score": 94.46280991735537,
         "omitted_weight": 0.12,
-        "score": 59.78321452794122,
-        "change_from_base": -3.216616432921356,
+        "score": 59.73757134523299,
+        "change_from_base": -3.1075139196361974,
         "regime": "PREPARAR"
       },
       {
         "label": "Concentración y subida temática",
-        "omitted_score": 74.39837876978507,
+        "omitted_score": 76.48951027441734,
         "omitted_weight": 0.1,
-        "score": 63.342778722949376,
-        "change_from_base": 0.34294776208680133,
+        "score": 62.97891987649276,
+        "change_from_base": 0.1338346116235698,
         "regime": "PREPARAR"
       },
       {
         "label": "Apalancamiento y reversión",
         "omitted_score": 57.767836344757825,
         "omitted_weight": 0.08,
-        "score": 64.97851518426303,
-        "change_from_base": 1.9786842234004567,
+        "score": 64.88572894025874,
+        "change_from_base": 2.0406436753895534,
         "regime": "PREPARAR"
       },
       {
         "label": "Oferta de nuevas acciones",
         "omitted_score": 70.0,
         "omitted_weight": 0.05,
-        "score": 63.39929795663621,
-        "change_from_base": 0.3994669957736363,
+        "score": 63.27940445238669,
+        "change_from_base": 0.4343191875175023,
         "regime": "PREPARAR"
       },
       {
         "label": "Crédito y financiamiento",
         "omitted_score": 0.0,
         "omitted_weight": 0.25,
-        "score": 85.56422407725057,
-        "change_from_base": 22.564393116387997,
+        "score": 85.18206660222181,
+        "change_from_base": 22.33698133735262,
         "regime": "ALERTA CRÍTICA"
       },
       {
         "label": "Ruptura interna del mercado",
         "omitted_score": 100.0,
         "omitted_weight": 0.25,
-        "score": 44.93922407725058,
-        "change_from_base": -18.060606883611996,
+        "score": 44.5570666022218,
+        "change_from_base": -18.28801866264739,
         "regime": "VIGILAR"
       },
       {
         "label": "Volatilidad y presión vendedora",
-        "omitted_score": 74.020193241472,
+        "omitted_score": 71.59446759842788,
         "omitted_weight": 0.15,
-        "score": 59.39680197464178,
-        "change_from_base": -3.6030289862207923,
+        "score": 59.60591512510501,
+        "change_from_base": -3.239170139764184,
         "regime": "PREPARAR"
       }
     ],
@@ -214,15 +214,15 @@
         "base_weight": 0.12,
         "weight_minus_25pct": {
           "target_weight": 0.09,
-          "score": 61.9272294055276,
+          "score": 61.767208288079885,
           "regime": "PREPARAR",
-          "change_from_base": -1.0726015553349768
+          "change_from_base": -1.0778769767893053
         },
         "weight_plus_25pct": {
           "target_weight": 0.15,
-          "score": 64.07243251619755,
+          "score": 63.92296224165848,
           "regime": "PREPARAR",
-          "change_from_base": 1.0726015553349768
+          "change_from_base": 1.077876976789291
         }
       },
       {
@@ -230,15 +230,15 @@
         "base_weight": 0.1,
         "weight_minus_25pct": {
           "target_weight": 0.07500000000000001,
-          "score": 62.68320463283696,
+          "score": 62.46607345904841,
           "regime": "PREPARAR",
-          "change_from_base": -0.3166263280256132
+          "change_from_base": -0.379011805820781
         },
         "weight_plus_25pct": {
           "target_weight": 0.125,
-          "score": 63.3164572888882,
+          "score": 63.224097070689965,
           "regime": "PREPARAR",
-          "change_from_base": 0.3166263280256274
+          "change_from_base": 0.3790118058207739
         }
       },
       {
@@ -246,15 +246,15 @@
         "base_weight": 0.08,
         "weight_minus_25pct": {
           "target_weight": 0.06,
-          "score": 63.11356997425615,
+          "score": 62.95546024139334,
           "regime": "PREPARAR",
-          "change_from_base": 0.11373901339357673
+          "change_from_base": 0.11037497652414885
         },
         "weight_plus_25pct": {
           "target_weight": 0.1,
-          "score": 62.886091947469,
+          "score": 62.73471028834503,
           "regime": "PREPARAR",
-          "change_from_base": -0.11373901339357673
+          "change_from_base": -0.11037497652416306
         }
       },
       {
@@ -262,15 +262,15 @@
         "base_weight": 0.05,
         "weight_minus_25pct": {
           "target_weight": 0.037500000000000006,
-          "score": 62.90772347350551,
+          "score": 62.75094164993327,
           "regime": "PREPARAR",
-          "change_from_base": -0.09210748735706176
+          "change_from_base": -0.09414361493592338
         },
         "weight_plus_25pct": {
           "target_weight": 0.0625,
-          "score": 63.09193844821966,
+          "score": 62.93922887980512,
           "regime": "PREPARAR",
-          "change_from_base": 0.09210748735708307
+          "change_from_base": 0.09414361493593049
         }
       },
       {
@@ -278,15 +278,15 @@
         "base_weight": 0.25,
         "weight_minus_25pct": {
           "target_weight": 0.1875,
-          "score": 68.24981687426778,
+          "score": 68.08217570360829,
           "regime": "ALERTA ALTA",
-          "change_from_base": 5.2499859134052045
+          "change_from_base": 5.237090438739095
         },
         "weight_plus_25pct": {
           "target_weight": 0.3125,
-          "score": 57.749845047457356,
+          "score": 57.60799482613008,
           "regime": "PREPARAR",
-          "change_from_base": -5.249985913405219
+          "change_from_base": -5.237090438739109
         }
       },
       {
@@ -294,15 +294,15 @@
         "base_weight": 0.25,
         "weight_minus_25pct": {
           "target_weight": 0.1875,
-          "score": 59.91648354093446,
+          "score": 59.74884237027495,
           "regime": "PREPARAR",
-          "change_from_base": -3.083347419928117
+          "change_from_base": -3.0962428945942406
         },
         "weight_plus_25pct": {
           "target_weight": 0.3125,
-          "score": 66.0831783807907,
+          "score": 65.94132815946342,
           "regime": "ALERTA ALTA",
-          "change_from_base": 3.083347419928124
+          "change_from_base": 3.0962428945942335
         }
       },
       {
@@ -310,15 +310,15 @@
         "base_weight": 0.15,
         "weight_minus_25pct": {
           "target_weight": 0.11249999999999999,
-          "score": 62.51363850730628,
+          "score": 62.45908310309455,
           "regime": "PREPARAR",
-          "change_from_base": -0.48619245355629204
+          "change_from_base": -0.3860021617746412
         },
         "weight_plus_25pct": {
           "target_weight": 0.1875,
-          "score": 63.48602341441888,
+          "score": 63.23108742664384,
           "regime": "PREPARAR",
-          "change_from_base": 0.48619245355630625
+          "change_from_base": 0.3860021617746483
         }
       }
     ],
@@ -347,8 +347,8 @@
       "one_at_a_time": "Se reduce o aumenta un peso 25% respecto de su valor base y se redistribuye el resto proporcionalmente."
     },
     "model_version": "2.0.0",
-    "generated_at": "2026-12-09T05:23:21-06:00",
-    "market_as_of": "2026-12-08",
+    "generated_at": "2026-12-11T23:53:38-06:00",
+    "market_as_of": "2026-12-11",
     "config_sha256": "bfb664c53d9a498eb60633187ee9f34092474d27be4d9fb877d922cf15736f5b",
     "historical_validation": {
       "status": "not_yet_available",
@@ -372,13 +372,13 @@
     {
       "key": "suppliers",
       "label": "Pulso de proveedores y semiconductores",
-      "score": 58.22862918071833,
+      "score": 46.53362664906137,
       "weight": 0.2,
-      "reading": "En 20 días, semiconductores rindieron 13.7 puntos menos que las grandes tecnológicas.",
+      "reading": "En 20 días, semiconductores rindieron 12.0 puntos menos que las grandes tecnológicas.",
       "mode": "automatic",
       "available": true,
       "effective_weight": 0.23529411764705885,
-      "contribution": 13.700853924874902
+      "contribution": 10.949088623308558
     },
     {
       "key": "physical_buildout",
@@ -437,27 +437,27 @@
     }
   ],
   "inputs": {
-    "excess_return_pp": 57.868920386694,
+    "excess_return_pp": 65.71066352906503,
     "relative_returns_2y_pp": {
-      "QQQ": 4.2639274860458265,
-      "SMH": 48.8134851952468,
-      "SOXX": 57.868920386694,
-      "NVDA": -29.731034890270045
+      "QQQ": 4.185994695734774,
+      "SMH": 54.34941974721268,
+      "SOXX": 65.71066352906503,
+      "NVDA": -28.80580412674656
     },
-    "vix": 22.649999618530273,
-    "vix_5d_change": 0.2323177721834877,
-    "nfci": -0.407,
-    "nfci_4w_change": 0.049000000000000044,
-    "curve_10y_2y": 0.17999999999999972,
-    "pct_below_50dma": 0.7777777777777778,
-    "pct_below_200dma": 0.6666666666666666,
+    "vix": 23.25,
+    "vix_5d_change": 0.07291185593647076,
+    "nfci": -0.422,
+    "nfci_4w_change": 0.019000000000000017,
+    "curve_10y_2y": 0.13999999999999968,
+    "pct_below_50dma": 0.8888888888888888,
+    "pct_below_200dma": 0.7777777777777778,
     "qqq_below_200dma": true,
     "smh_below_200dma": true,
-    "distribution_days_average": 7.333333333333333,
-    "distribution_days_max": 12.0,
-    "large_down_days_average": 6.333333333333333,
+    "distribution_days_average": 7.666666666666667,
+    "distribution_days_max": 10.0,
+    "large_down_days_average": 6.888888888888889,
     "distribution_score": 100.0,
-    "regime_score": 61.0576960655478,
+    "regime_score": 52.41276456693682,
     "capex_fundamentals": {
       "companies": {
         "MSFT": {
@@ -650,14 +650,14 @@
       "score": 0.0,
       "formula": "clamp(50 - 2.5 × crecimiento interanual en puntos porcentuales)",
       "available_observations": 154,
-      "fetched_at": "2026-12-09T11:23:23+00:00",
+      "fetched_at": "2026-12-12T05:53:41+00:00",
       "note": "Proxy mensual de actividad de construcción de centros de datos. No observa cancelaciones individuales ni conexiones eléctricas."
     },
     "cloud_gpu_snapshot": {
       "source": "https://prices.azure.com/api/retail/prices",
       "sku": "Standard_ND96isr_H100_v5",
       "currency": "USD",
-      "fetched_at": "2026-12-09T11:23:23+00:00",
+      "fetched_at": "2026-12-12T05:53:41+00:00",
       "price_effective_as_of": "2026-01-01",
       "median_discount": 0.8151999999999999,
       "median_discount_percent": 81.52,
@@ -889,11 +889,11 @@
   "data_quality": {
     "status": "Parcial",
     "warnings": [
-      "CAPE de Shiller está vencida (145 días; máximo 45).",
-      "Capitalización bursátil / PIB está vencida (160 días; máximo 90).",
-      "Concentración del S&P 500 está vencida (142 días; máximo 30).",
-      "Deuda de margen está vencida (162 días; máximo 75).",
-      "Prima por riesgo crediticio (EBP) está vencida (162 días; máximo 75)."
+      "CAPE de Shiller está vencida (147 días; máximo 45).",
+      "Capitalización bursátil / PIB está vencida (162 días; máximo 90).",
+      "Concentración del S&P 500 está vencida (144 días; máximo 30).",
+      "Deuda de margen está vencida (164 días; máximo 75).",
+      "Prima por riesgo crediticio (EBP) está vencida (164 días; máximo 75)."
     ],
     "source_fallback_count": 7,
     "capex_coverage": 0.85,
@@ -904,7 +904,7 @@
       "label": "Mercado y fundamentales",
       "provider": "Yahoo Finance vía yfinance",
       "url": "https://finance.yahoo.com/",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-11",
       "mode": "Automático",
       "status": "Disponible",
       "note": "No se redistribuyen series de cotizaciones."
@@ -913,7 +913,7 @@
       "label": "Volatilidad implícita (VIX)",
       "provider": "Yahoo Finance vía yfinance",
       "url": "https://finance.yahoo.com/quote/%5EVIX/",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "mode": "Automático",
       "status": "Fuente alterna"
     },
@@ -921,7 +921,7 @@
       "label": "Condiciones financieras (NFCI)",
       "provider": "Reserva Federal de Chicago",
       "url": "https://www.chicagofed.org/research/data/nfci/current-data",
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-04",
       "mode": "Automático",
       "status": "Disponible"
     },
@@ -929,7 +929,7 @@
       "label": "Curva del Tesoro 10Y–2Y",
       "provider": "Departamento del Tesoro de EE. UU.",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-11",
       "mode": "Automático",
       "status": "Fuente alterna"
     },
@@ -967,7 +967,7 @@
       "as_of": "2026-07-17",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 145 días; máximo: 45."
+      "note": "Edad: 147 días; máximo: 45."
     },
     {
       "label": "Capitalización bursátil / PIB",
@@ -976,7 +976,7 @@
       "as_of": "2026-07-02",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 160 días; máximo: 90."
+      "note": "Edad: 162 días; máximo: 90."
     },
     {
       "label": "Concentración del S&P 500",
@@ -985,7 +985,7 @@
       "as_of": "2026-07-20",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 142 días; máximo: 30."
+      "note": "Edad: 144 días; máximo: 30."
     },
     {
       "label": "Deuda de margen",
@@ -994,7 +994,7 @@
       "as_of": "2026-06",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 162 días; máximo: 75."
+      "note": "Edad: 164 días; máximo: 75."
     },
     {
       "label": "Emisiones de acciones",
@@ -1003,7 +1003,7 @@
       "as_of": "2026-H1",
       "mode": "Manual fechado",
       "status": "Disponible",
-      "note": "Edad: 162 días; máximo: 220."
+      "note": "Edad: 164 días; máximo: 220."
     },
     {
       "label": "Prima por riesgo crediticio (EBP)",
@@ -1012,7 +1012,7 @@
       "as_of": "2026-06",
       "mode": "Manual fechado",
       "status": "Vencida",
-      "note": "Edad: 162 días; máximo: 75."
+      "note": "Edad: 164 días; máximo: 75."
     }
   ],
   "slow_inputs_as_of": {
