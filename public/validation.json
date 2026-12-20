@@ -122,8 +122,8 @@
       "label": "Crédito y financiamiento",
       "omitted_score": 0.0,
       "omitted_weight": 0.25,
-      "score": 80.71957102729772,
-      "change_from_base": 20.487908549328296,
+      "score": 80.71957102729775,
+      "change_from_base": 20.487908549328324,
       "regime": "ALERTA CRÍTICA"
     },
     {
@@ -138,8 +138,8 @@
       "label": "Volatilidad y presión vendedora",
       "omitted_score": 54.9574442792551,
       "omitted_weight": 0.15,
-      "score": 59.34915694719226,
-      "change_from_base": -0.8825055307771592,
+      "score": 59.34915694719227,
+      "change_from_base": -0.8825055307771521,
       "regime": "PREPARAR"
     }
   ],
@@ -149,15 +149,15 @@
       "base_weight": 0.12,
       "weight_minus_25pct": {
         "target_weight": 0.09,
-        "score": 59.06469154253581,
+        "score": 59.064691542535805,
         "regime": "PREPARAR",
-        "change_from_base": -1.1669709354336106
+        "change_from_base": -1.1669709354336177
       },
       "weight_plus_25pct": {
         "target_weight": 0.15,
-        "score": 61.39863341340302,
+        "score": 61.398633413403026,
         "regime": "PREPARAR",
-        "change_from_base": 1.1669709354335964
+        "change_from_base": 1.1669709354336035
       }
     },
     {
@@ -165,9 +165,9 @@
       "base_weight": 0.1,
       "weight_minus_25pct": {
         "target_weight": 0.07500000000000001,
-        "score": 59.68419624086278,
+        "score": 59.68419624086279,
         "regime": "PREPARAR",
-        "change_from_base": -0.5474662371066401
+        "change_from_base": -0.547466237106633
       },
       "weight_plus_25pct": {
         "target_weight": 0.125,
@@ -187,9 +187,9 @@
       },
       "weight_plus_25pct": {
         "target_weight": 0.1,
-        "score": 60.17810104029091,
+        "score": 60.1781010402909,
         "regime": "PREPARAR",
-        "change_from_base": -0.053561437678510515
+        "change_from_base": -0.053561437678524726
       }
     },
     {
@@ -197,15 +197,15 @@
       "base_weight": 0.05,
       "weight_minus_25pct": {
         "target_weight": 0.037500000000000006,
-        "score": 60.103131721100596,
+        "score": 60.1031317211006,
         "regime": "PREPARAR",
-        "change_from_base": -0.12853075686882676
+        "change_from_base": -0.12853075686881965
       },
       "weight_plus_25pct": {
         "target_weight": 0.0625,
-        "score": 60.36019323483825,
+        "score": 60.36019323483824,
         "regime": "PREPARAR",
-        "change_from_base": 0.12853075686882676
+        "change_from_base": 0.12853075686881965
       }
     },
     {
@@ -229,9 +229,9 @@
       "base_weight": 0.25,
       "weight_minus_25pct": {
         "target_weight": 0.1875,
-        "score": 57.07195533878786,
+        "score": 57.07195533878785,
         "regime": "PREPARAR",
-        "change_from_base": -3.159707139181563
+        "change_from_base": -3.1597071391815703
       },
       "weight_plus_25pct": {
         "target_weight": 0.3125,
@@ -245,9 +245,9 @@
       "base_weight": 0.15,
       "weight_minus_25pct": {
         "target_weight": 0.11249999999999999,
-        "score": 60.464348574971524,
+        "score": 60.46434857497152,
         "regime": "PREPARAR",
-        "change_from_base": 0.23268609700210163
+        "change_from_base": 0.23268609700209453
       },
       "weight_plus_25pct": {
         "target_weight": 0.1875,
@@ -282,7 +282,7 @@
     "one_at_a_time": "Se reduce o aumenta un peso 25% respecto de su valor base y se redistribuye el resto proporcionalmente."
   },
   "model_version": "2.0.0",
-  "generated_at": "2026-12-19T11:06:10-06:00",
+  "generated_at": "2026-12-19T23:01:41-06:00",
   "market_as_of": "2026-12-18",
   "config_sha256": "bfb664c53d9a498eb60633187ee9f34092474d27be4d9fb877d922cf15736f5b",
   "historical_validation": {
