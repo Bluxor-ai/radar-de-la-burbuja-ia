@@ -5,7 +5,7 @@
   "seed": 20260723,
   "samples": 20000,
   "base": {
-    "score": 59.767312417698854,
+    "score": 59.76731326597007,
     "regime": "PREPARAR",
     "structural_weight": 0.35,
     "confirmation_weight": 0.65,
@@ -17,7 +17,7 @@
       },
       {
         "label": "Concentración y subida temática",
-        "score": 75.20836471118788,
+        "score": 75.20837319389996,
         "weight": 0.1
       },
       {
@@ -51,9 +51,9 @@
     "scenario_a_fixed_group_shares": {
       "method": "Cada peso recibe un multiplicador uniforme entre 0.75 y 1.25. Los primeros cuatro se renormalizan a 35% y los últimos tres a 65%.",
       "score_percentiles": {
-        "p5": 55.48419663677461,
-        "p50": 59.73461797854715,
-        "p95": 64.00232786051782
+        "p5": 55.48419760126606,
+        "p50": 59.73461884402383,
+        "p95": 64.00232851223676
       },
       "base_regime_retained_pct": 98.675,
       "regime_distribution_pct": {
@@ -63,15 +63,15 @@
         "ALERTA ALTA": 1.325,
         "ALERTA CRÍTICA": 0.0
       },
-      "minimum_score": 53.00115249121119,
-      "maximum_score": 66.39522183073694
+      "minimum_score": 53.00115342602439,
+      "maximum_score": 66.39522255182234
     },
     "scenario_b_variable_structural_share": {
       "method": "Usa los mismos multiplicadores por bloque; el peso estructural se sortea con distribución triangular 25%/35%/45% y confirmación recibe el resto.",
       "score_percentiles": {
-        "p5": 55.08593999977111,
-        "p50": 59.792249219955096,
-        "p95": 64.23157957877517
+        "p5": 55.08594086500845,
+        "p50": 59.79224996555887,
+        "p95": 64.23158028161268
       },
       "base_regime_retained_pct": 97.875,
       "regime_distribution_pct": {
@@ -81,8 +81,8 @@
         "ALERTA ALTA": 2.125,
         "ALERTA CRÍTICA": 0.0
       },
-      "minimum_score": 50.73036942798106,
-      "maximum_score": 67.57415385040238
+      "minimum_score": 50.730370133513205,
+      "maximum_score": 67.57415465433527
     }
   },
   "leave_one_out": [
@@ -90,47 +90,47 @@
       "label": "Valuación y expectativas",
       "omitted_score": 94.46280991735537,
       "omitted_weight": 0.12,
-      "score": 56.59295612085069,
-      "change_from_base": -3.174356296848167,
+      "score": 56.59295741169817,
+      "change_from_base": -3.1743558542718944,
       "regime": "PREPARAR"
     },
     {
       "label": "Concentración y subida temática",
-      "omitted_score": 75.20836471118788,
+      "omitted_score": 75.20837319389996,
       "omitted_weight": 0.1,
       "score": 60.02926158564537,
-      "change_from_base": 0.26194916794651846,
+      "change_from_base": 0.2619483196753052,
       "regime": "PREPARAR"
     },
     {
       "label": "Apalancamiento y reversión",
       "omitted_score": 57.767836344757825,
       "omitted_weight": 0.08,
-      "score": 61.76999622454828,
-      "change_from_base": 2.0026838068494257,
+      "score": 61.7699973241591,
+      "change_from_base": 2.0026840581890326,
       "regime": "PREPARAR"
     },
     {
       "label": "Oferta de nuevas acciones",
       "omitted_score": 70.0,
       "omitted_weight": 0.05,
-      "score": 60.18027917916253,
-      "change_from_base": 0.4129667614636787,
+      "score": 60.180280168812274,
+      "change_from_base": 0.41296690284220716,
       "regime": "PREPARAR"
     },
     {
       "label": "Crédito y financiamiento",
       "omitted_score": 0.0,
       "omitted_weight": 0.25,
-      "score": 80.26075732327186,
-      "change_from_base": 20.493444905573007,
+      "score": 80.26075817154306,
+      "change_from_base": 20.493444905572993,
       "regime": "ALERTA CRÍTICA"
     },
     {
       "label": "Ruptura interna del mercado",
       "omitted_score": 98.14814814814815,
       "omitted_weight": 0.25,
-      "score": 40.38807213808666,
+      "score": 40.38807298635788,
       "change_from_base": -19.37924027961219,
       "regime": "VIGILAR"
     },
@@ -138,8 +138,8 @@
       "label": "Volatilidad y presión vendedora",
       "omitted_score": 55.01649874586506,
       "omitted_weight": 0.15,
-      "score": 58.87594871693021,
-      "change_from_base": -0.8913637007686432,
+      "score": 58.87594956520142,
+      "change_from_base": -0.8913637007686503,
       "regime": "PREPARAR"
     }
   ],
@@ -149,15 +149,15 @@
       "base_weight": 0.12,
       "weight_minus_25pct": {
         "target_weight": 0.09,
-        "score": 58.584511366574205,
+        "score": 58.584512243763754,
         "regime": "PREPARAR",
-        "change_from_base": -1.182801051124649
+        "change_from_base": -1.1828010222063128
       },
       "weight_plus_25pct": {
         "target_weight": 0.15,
-        "score": 60.9501134688235,
+        "score": 60.95011428817637,
         "regime": "PREPARAR",
-        "change_from_base": 1.182801051124649
+        "change_from_base": 1.1828010222063057
       }
     },
     {
@@ -165,15 +165,15 @@
       "base_weight": 0.1,
       "weight_minus_25pct": {
         "target_weight": 0.07500000000000001,
-        "score": 59.338394298435276,
+        "score": 59.33839493463868,
         "regime": "PREPARAR",
-        "change_from_base": -0.42891811926357803
+        "change_from_base": -0.42891833133138846
       },
       "weight_plus_25pct": {
         "target_weight": 0.125,
-        "score": 60.19623053696244,
+        "score": 60.19623159730145,
         "regime": "PREPARAR",
-        "change_from_base": 0.42891811926358514
+        "change_from_base": 0.42891833133138135
       }
     },
     {
@@ -181,15 +181,15 @@
       "base_weight": 0.08,
       "weight_minus_25pct": {
         "target_weight": 0.06,
-        "score": 59.81077928884974,
+        "score": 59.81078015556162,
         "regime": "PREPARAR",
-        "change_from_base": 0.043466871150883435
+        "change_from_base": 0.043466889591556424
       },
       "weight_plus_25pct": {
         "target_weight": 0.1,
-        "score": 59.72384554654797,
+        "score": 59.723846376378496,
         "regime": "PREPARAR",
-        "change_from_base": -0.043466871150883435
+        "change_from_base": -0.043466889591570634
       }
     },
     {
@@ -197,15 +197,15 @@
       "base_weight": 0.05,
       "weight_minus_25pct": {
         "target_weight": 0.037500000000000006,
-        "score": 59.632671791615955,
+        "score": 59.63267265104862,
         "regime": "PREPARAR",
-        "change_from_base": -0.1346406260828985
+        "change_from_base": -0.13464061492144452
       },
       "weight_plus_25pct": {
         "target_weight": 0.0625,
-        "score": 59.90195304378177,
+        "score": 59.90195388089152,
         "regime": "PREPARAR",
-        "change_from_base": 0.13464062608291982
+        "change_from_base": 0.13464061492145163
       }
     },
     {
@@ -213,15 +213,15 @@
       "base_weight": 0.25,
       "weight_minus_25pct": {
         "target_weight": 0.1875,
-        "score": 64.74792178584042,
+        "score": 64.7479227048009,
         "regime": "PREPARAR",
-        "change_from_base": 4.980609368141565
+        "change_from_base": 4.980609438830832
       },
       "weight_plus_25pct": {
         "target_weight": 0.3125,
-        "score": 54.786703049557275,
+        "score": 54.78670382713921,
         "regime": "PREPARAR",
-        "change_from_base": -4.980609368141579
+        "change_from_base": -4.980609438830854
       }
     },
     {
@@ -229,15 +229,15 @@
       "base_weight": 0.25,
       "weight_minus_25pct": {
         "target_weight": 0.1875,
-        "score": 56.56890944016141,
+        "score": 56.568910359121894,
         "regime": "PREPARAR",
-        "change_from_base": -3.198402977537441
+        "change_from_base": -3.198402906848173
       },
       "weight_plus_25pct": {
         "target_weight": 0.3125,
-        "score": 62.965715395236295,
+        "score": 62.965716172818226,
         "regime": "PREPARAR",
-        "change_from_base": 3.198402977537441
+        "change_from_base": 3.198402906848159
       }
     },
     {
@@ -245,15 +245,15 @@
       "base_weight": 0.15,
       "weight_minus_25pct": {
         "target_weight": 0.11249999999999999,
-        "score": 59.97690713851506,
+        "score": 59.97690802421,
         "regime": "PREPARAR",
-        "change_from_base": 0.2095947208162059
+        "change_from_base": 0.20959475823993046
       },
       "weight_plus_25pct": {
         "target_weight": 0.1875,
-        "score": 59.55771769688266,
+        "score": 59.55771850773014,
         "regime": "PREPARAR",
-        "change_from_base": -0.20959472081619168
+        "change_from_base": -0.20959475823993046
       }
     }
   ],
@@ -282,7 +282,7 @@
     "one_at_a_time": "Se reduce o aumenta un peso 25% respecto de su valor base y se redistribuye el resto proporcionalmente."
   },
   "model_version": "2.0.0",
-  "generated_at": "2027-01-01T00:56:30-06:00",
+  "generated_at": "2027-01-01T13:53:04-06:00",
   "market_as_of": "2026-12-31",
   "config_sha256": "bfb664c53d9a498eb60633187ee9f34092474d27be4d9fb877d922cf15736f5b",
   "historical_validation": {
